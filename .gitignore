@@ -1,0 +1,37 @@
+# Build output
+build/
+dist/
+*.exe
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temp files
+*.tmp
+*.temp
+*.log
+
+# Environment
+.env
+.venv/
+venv/
+ENV/
+
+# PyInstaller
+*.spec.bak
+*.manifest
+
+# Test
+.pytest_cache/
+.coverage
+htmlcov/
